@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Weather Search</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="search-bar">
+        <h1>Weather</h1>
+        <form id="search-form" class="search-form" autocomplete="off">
+          <div class="controls">
+            <input id="search" name="q" type="search" placeholder="Search city..." aria-label="Search city" />
+            <button type="button" id="loc-btn" class="btn" title="Use current location">📍</button>
+            <div class="unit-toggle" aria-hidden="false">
+              <button id="unit-toggle" class="btn" title="Toggle °C/°F">°C/°F</button>
+            </div>
+            <span id="loading" class="loading hidden" aria-live="polite">Loading…</span>
+          </div>
+        </form>
+      </header>
+
+      <section id="result" class="result hidden">
+        <div class="card">
+          <div class="left">
+            <img id="icon" alt="weather icon" />
+          </div>
+          <div class="right">
+            <h2 id="city">—</h2>
+            <p class="temp"><span id="temp">—</span><span id="unit">°C</span></p>
+            <p class="meta">Humidity: <span id="humidity">—</span>%</p>
+            <p class="desc" id="desc">—</p>
+            <p class="meta">Rain chance (next 12h): <span id="rain-chance">—</span>%</p>
+            <p class="meta">Hot hours (next 12h): <span id="hot-percent">—</span></p>
+            <p class="updated" id="last-updated"></p>
+          </div>
+        </div>
+      </section>
+
+      <p id="error" class="error hidden"></p>
+    </main>
+
+    <script src="script.js" type="module"></script>
+  </body>
+</html>
